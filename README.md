@@ -7,6 +7,6 @@
 - Activate the venv
   - venv\Scripts\activate (windows)
   - source venv/bin/activate (macOS/Linux:)
-  - pip install -r .\requirement.txt
-  - playwright install --with-deps 
-  - pytest (to run all the cases)
+- pip install -r .\requirement.txt
+- playwright install --with-deps 
+- pytest (to run all the cases)
