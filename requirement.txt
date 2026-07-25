@@ -1,0 +1,37 @@
+# Core
+playwright==1.55.0
+pytest==8.4.2
+
+# Parallel Execution
+pytest-xdist==3.8.0
+
+# Retry Failed Tests
+pytest-rerunfailures==16.1
+
+# HTML Reports
+pytest-html==4.1.1
+
+# Allure Reporting
+allure-pytest==2.15.0
+
+# Environment Variables
+python-dotenv==1.1.1
+
+# Logging
+loguru==0.7.3
+
+# API Testing
+requests==2.32.5
+
+# Test Data
+faker==37.8.0
+
+# Data Validation
+pydantic==2.11.9
+
+# Optional: Data Driven Testing
+openpyxl==3.1.5
+pandas==2.3.2
+
+# Optional: YAML Support
+PyYAML==6.0.3

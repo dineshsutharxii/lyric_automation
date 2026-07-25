@@ -3,5 +3,6 @@
 - Clone project on your mahcine
   - git clone https://github.com/dineshsutharxii/lyric_automation.git
 - python -m venv venv
-- venv\Scripts\activate (windows)
-  source venv/bin/activate (macOS/Linux:)
+- Activate the venv
+  - venv\Scripts\activate (windows)
+  - source venv/bin/activate (macOS/Linux:)

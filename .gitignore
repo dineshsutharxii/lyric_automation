@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Reports
+reports/
+allure-results/
+allure-report/
+html-report/
+
+# Playwright
+playwright-report/
+test-results/
+screenshots/
+videos/
+traces/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
