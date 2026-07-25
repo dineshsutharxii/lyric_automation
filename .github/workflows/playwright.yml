@@ -35,6 +35,10 @@ jobs:
         run: playwright install --with-deps
 
       - name: Run Tests
+        env:
+          BASE_URL: ${{ secrets.BASE_URL }}
+          BROWSER: chromium
+          HEADLESS: True
         run: pytest
 
       - name: Upload HTML Report
