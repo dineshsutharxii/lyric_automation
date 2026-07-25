@@ -11,14 +11,20 @@ def playwright():
 
 @pytest.fixture(scope="session")
 def browser(playwright):
-    browser = playwright.chromium.launch(headless=HEADLESS)
+    browser = playwright.chromium.launch(headless=HEADLESS, args=["--start-maximized"])
     yield browser
     browser.close()
 
+@pytest.fixture(scope="session")
+def browser_context_args(browser_context_args):
+    return {
+        **browser_context_args,
+        "viewport": None,  # Disables the default fixed viewport size
+    }
 
 @pytest.fixture
 def context(browser):
-    context = browser.new_context()
+    context = browser.new_context(no_viewport=True)
     yield context
     context.close()
 
