@@ -15,12 +15,14 @@ def browser(playwright):
     yield browser
     browser.close()
 
+
 @pytest.fixture(scope="session")
 def browser_context_args(browser_context_args):
     return {
         **browser_context_args,
         "viewport": None,  # Disables the default fixed viewport size
     }
+
 
 @pytest.fixture
 def context(browser):
@@ -34,3 +36,4 @@ def page(context):
     page = context.new_page()
     yield page
     page.close()
+
