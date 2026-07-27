@@ -1,5 +1,7 @@
 import pytest
 from pages.home_page import HomePage
+from tests.book_demo import BookDemo
+from tests.empower_chicago_page import EmpowerChicago
 from utils.logger import log
 
 
@@ -19,4 +21,3 @@ def test_logger():
     log.warning("Warning message")
     log.error("Error message")
 
-    assert True
